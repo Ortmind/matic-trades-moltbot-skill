@@ -1,12 +1,12 @@
 # Matic Trades Moltbot Skill Pack
 
-Complete Moltbot integration for [Matic Trades API](https://console.matictrades.com) - an all-in-one AI trading API with natural language tools for chart analysis, social sentiment, news, data, and more.
+Complete Moltbot integration for [Matic Trades API]((https://matictrades.com/)) - an all-in-one AI trading API with natural language tools for chart analysis, social sentiment, news, data, and more.
 
 ## 🚀 Quick Start
 
 ### 1. Get Your API Key
 
-Sign up at [console.matictrades.com](https://console.matictrades.com) and get your API key.
+Sign up at [https://matictrades.com/] and get your API key.
 
 ### 2. Install Skills
 
@@ -142,12 +142,11 @@ matic_trades_api_key: "your-api-key-here"
 
 ## 📚 API Documentation
 
-Full API documentation available at [Matic Trades Docs](https://docs.matictrades.com)
+Full API documentation available at [[Matic Trades Docs](https://matictrades.com/docs)]
 
 ## 🤝 Support
 
-- Get API key: [console.matictrades.com](https://console.matictrades.com)
-- API Docs: [docs.matictrades.com](https://docs.matictrades.com)
+- Get API key: (https://matictrades.com/console)
 - Issues: Open an issue on this repository
 
 ## 📄 License
